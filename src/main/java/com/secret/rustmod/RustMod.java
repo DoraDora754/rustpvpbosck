@@ -15,8 +15,9 @@ public class RustMod {
     public static final SimpleNetworkWrapper NET = NetworkRegistry.INSTANCE.newSimpleChannel(MODID);
 
     public static final CreativeTabs TAB = new CreativeTabs("rustmod") {
-        @Override public ItemStack getTabIconItem() { return new ItemStack(ModItems.AK47); }
-    };
+       @Override public ItemStack createIcon() {
+    return new ItemStack(ModItems.AK47);
+}
 
     @SidedProxy(clientSide = "com.secret.rustmod.ClientProxy", serverSide = "com.secret.rustmod.CommonProxy")
     public static CommonProxy proxy;
