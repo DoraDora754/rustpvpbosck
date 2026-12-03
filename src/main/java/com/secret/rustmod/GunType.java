@@ -5,7 +5,7 @@ public enum GunType {
     AK47     ("ak47",      30, 3,   6.0f,  1.4f,  1.5f,  0.6f, 50,   true,  false, 120,  2.0f, 0.85f, true),
     THOMPSON ("thompson",  20, 3,   4.0f,  1.0f,  1.0f,  0.5f, 50,   true,  false, 90,   2.0f, 0.88f, false),
     MP5      ("mp5",       30, 2,   3.5f,  0.9f,  0.8f,  0.4f, 40,   true,  false, 90,   2.0f, 0.88f, false),
-    BOLT     ("bolt",      4,  30,  16.0f, 0.05f, 4.5f,  0.3f, 60,   false, true,  300,  3.0f, 0.35f, true);
+    BOLT     ("bolt",      6,  30,  16.0f, 0.05f, 4.5f,  0.3f, 60,   false, true,  300,  3.0f, 0.35f, true);
 
     public final String id;
     public final int mag, delay, reload, range;       // delay/reload in ticks
