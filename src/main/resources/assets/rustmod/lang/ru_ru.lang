@@ -1,0 +1,15 @@
+itemGroup.rustmod=Rust Arsenal
+item.rustmod.ak47.name=Assault Rifle
+item.rustmod.thompson.name=Thompson
+item.rustmod.mp5.name=MP5A4
+item.rustmod.bolt.name=Bolt Action Rifle
+item.rustmod.ammo_rifle.name=5.56 Rifle Ammo
+item.rustmod.ammo_pistol.name=Pistol Bullet
+item.rustmod.metal_facemask.name=Metal Facemask
+item.rustmod.metal_chestplate.name=Metal Chest Plate
+item.rustmod.roadsign_kilt.name=Road Sign Kilt
+item.rustmod.metal_boots.name=Metal Boots
+death.attack.bullet=%1$s was shot by %2$s
+key.rustmod.reload=Reload
+key.rustmod.freelook=Free Look
+key.categories.rustmod=Rust Arsenal
