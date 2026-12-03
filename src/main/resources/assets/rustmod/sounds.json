@@ -1,0 +1,8 @@
+{
+  "rustmod.test": {
+    "category": "player",
+    "sounds": [
+      "rustmod:test"
+    ]
+  }
+}
