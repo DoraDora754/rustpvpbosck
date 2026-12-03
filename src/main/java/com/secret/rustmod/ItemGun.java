@@ -25,7 +25,7 @@ public class ItemGun extends Item {
     public ItemGun(GunType t) {
         this.type = t;
         setRegistryName(RustMod.MODID, t.id);
-        setUnlocalizedName(RustMod.MODID + "." + t.id);
+        setTranslationKey(RustMod.MODID + "." + t.id);
         setMaxStackSize(1);
         setCreativeTab(RustMod.TAB);
     }
