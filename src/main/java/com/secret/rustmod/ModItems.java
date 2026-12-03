@@ -33,7 +33,7 @@ public class ModItems {
     private static Item basic(String id) {
         Item i = new Item();
         i.setRegistryName(RustMod.MODID, id);
-        i.setTranslationKey((RustMod.MODID + "." + id);
+        a.setTranslationKey(RustMod.MODID + "." + id);
         i.setCreativeTab(RustMod.TAB);
         return i;
     }
@@ -41,7 +41,7 @@ public class ModItems {
     private static Item armor(String id, EntityEquipmentSlot slot) {
         ItemArmor a = new ItemArmor(METAL, 0, slot);
         a.setRegistryName(RustMod.MODID, id);
-        a.setTranslationKey((RustMod.MODID + "." + id);
+        a.setTranslationKey(RustMod.MODID + "." + id);
         a.setCreativeTab(RustMod.TAB);
         return a;
     }
